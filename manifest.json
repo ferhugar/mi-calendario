@@ -1,1 +1,1 @@
-{"name":"Mi Calendario Premium Edition","short_name":"Mi Calendario","start_url":"./","display":"standalone","background_color":"#101216","theme_color":"#16191e","icons":[{"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any"}]}
+{"name":"Mi Calendario Premium Edition","short_name":"Mi Calendario","start_url":"./","display":"standalone","background_color":"#101216","theme_color":"#16191e","icons":[{"src":"calendar-icon-v53.svg","sizes":"any","type":"image/svg+xml","purpose":"any"}],"id":"/mi-calendario/","scope":"./"}
